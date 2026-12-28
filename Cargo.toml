@@ -1,0 +1,20 @@
+[workspace]
+resolver = "3"
+members = ["crates/xhw", "crates/xm-core", "crates/xm-ui", "crates/xxmon"]
+
+[workspace.dependencies]
+blackbird = { git = "https://github.com/s4njee/xcaliburv2.git", rev = "c2d7b4ed0209db5a4fc7a425cb393c9b81cb3a89" }
+clap = { version = "4.6.10" }
+gpui = { package = "gpui-pre", version = "=0.3.5" }
+gpui_platform = { package = "gpui-pre-platform", version = "=0.3.5" }
+libc = { version = "0.2" }
+libloading = { version = "0.8.9" }
+regex = { version = "1.12.2" }
+serde = { version = "1.0.229" }
+serde_json = { version = "1.0.151" }
+tar = { version = "0.4.46", default-features = false }
+tempfile = { version = "3.27.0" }
+x-term = { git = "https://github.com/s4njee/xcaliburv2.git", rev = "c2d7b4ed0209db5a4fc7a425cb393c9b81cb3a89" }
+xm-core = { path = "crates/xm-core" }
+xm-ui = { path = "crates/xm-ui" }
+zstd = { version = "0.13", default-features = false }

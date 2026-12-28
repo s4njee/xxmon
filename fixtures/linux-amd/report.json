@@ -1,0 +1,163 @@
+{
+  "schema": 1,
+  "os": {
+    "id": "os",
+    "fields": {
+      "release": {
+        "status": "known",
+        "value": "NAME=\"CachyOS Linux\"\nPRETTY_NAME=\"CachyOS\"\nID=cachyos\nID_LIKE=arch\nBUILD_ID=rolling\nANSI_COLOR=\"38;2;23;147;209\"\nHOME_URL=\"https://cachyos.org/\"\nDOCUMENTATION_URL=\"https://wiki.cachyos.org/\"\nSUPPORT_URL=\"https://discuss.cachyos.org/\"\nBUG_REPORT_URL=\"https://github.com/cachyos\"\nPRIVACY_POLICY_URL=\"https://terms.archlinux.org/docs/privacy-policy/\"\nLOGO=cachyos",
+        "source": {
+          "backend": "native",
+          "path": "File(\"/etc/os-release\")"
+        }
+      }
+    }
+  },
+  "cpus": [
+    {
+      "name": {
+        "status": "known",
+        "value": "AMD Ryzen 9 7950X 16-Core Processor",
+        "source": {
+          "backend": "procfs",
+          "path": "/proc/cpuinfo:model name"
+        }
+      },
+      "vendor": {
+        "status": "known",
+        "value": "AuthenticAMD",
+        "source": {
+          "backend": "procfs",
+          "path": "/proc/cpuinfo:vendor_id"
+        }
+      },
+      "architecture": {
+        "status": "missing",
+        "missing": {
+          "reason": "unsupported"
+        }
+      },
+      "family": {
+        "status": "missing",
+        "missing": {
+          "reason": "unsupported"
+        }
+      },
+      "model": {
+        "status": "missing",
+        "missing": {
+          "reason": "unsupported"
+        }
+      },
+      "stepping": {
+        "status": "missing",
+        "missing": {
+          "reason": "unsupported"
+        }
+      },
+      "codename": {
+        "status": "missing",
+        "missing": {
+          "reason": "unsupported"
+        }
+      },
+      "microcode": {
+        "status": "missing",
+        "missing": {
+          "reason": "unsupported"
+        }
+      },
+      "cores": {
+        "status": "missing",
+        "missing": {
+          "reason": "unsupported"
+        }
+      },
+      "threads": {
+        "status": "missing",
+        "missing": {
+          "reason": "unsupported"
+        }
+      },
+      "nominal_clock": {
+        "status": "missing",
+        "missing": {
+          "reason": "unsupported"
+        }
+      },
+      "features": {
+        "status": "missing",
+        "missing": {
+          "reason": "unsupported"
+        }
+      },
+      "caches": []
+    }
+  ],
+  "board": {
+    "id": "board",
+    "fields": {
+      "board": {
+        "status": "known",
+        "value": "PRO B650-VC WIFI (MS-7D78)",
+        "source": {
+          "backend": "native",
+          "path": "File(\"/sys/class/dmi/id/board_name\")"
+        }
+      },
+      "model": {
+        "status": "known",
+        "value": "MS-7D78",
+        "source": {
+          "backend": "native",
+          "path": "File(\"/sys/class/dmi/id/product_name\")"
+        }
+      },
+      "vendor": {
+        "status": "known",
+        "value": "Micro-Star International Co., Ltd.",
+        "source": {
+          "backend": "native",
+          "path": "File(\"/sys/class/dmi/id/sys_vendor\")"
+        }
+      }
+    }
+  },
+  "firmware": {
+    "id": "firmware",
+    "fields": {}
+  },
+  "memory": {
+    "total": {
+      "status": "known",
+      "value": 66457804800,
+      "source": {
+        "backend": "procfs",
+        "path": "/proc/meminfo:MemTotal"
+      }
+    },
+    "kind": {
+      "status": "missing",
+      "missing": {
+        "reason": "unsupported"
+      }
+    },
+    "configured_speed": {
+      "status": "missing",
+      "missing": {
+        "reason": "unsupported"
+      }
+    },
+    "channels": {
+      "status": "missing",
+      "missing": {
+        "reason": "unsupported"
+      }
+    }
+  },
+  "modules": [],
+  "gpus": [],
+  "drives": [],
+  "batteries": [],
+  "displays": []
+}

@@ -1,0 +1,159 @@
+{
+  "schema": 1,
+  "os": {
+    "id": "os",
+    "fields": {
+      "name": {
+        "status": "known",
+        "value": "Darwin",
+        "source": {
+          "backend": "native",
+          "path": "Sysctl(\"kern.ostype\")"
+        }
+      },
+      "release": {
+        "status": "known",
+        "value": "25.6.0",
+        "source": {
+          "backend": "native",
+          "path": "Sysctl(\"kern.osrelease\")"
+        }
+      }
+    }
+  },
+  "cpus": [
+    {
+      "name": {
+        "status": "known",
+        "value": "Apple M1 Max",
+        "source": {
+          "backend": "native",
+          "path": "Sysctl(\"machdep.cpu.brand_string\")"
+        }
+      },
+      "vendor": {
+        "status": "missing",
+        "missing": {
+          "reason": "unsupported"
+        }
+      },
+      "architecture": {
+        "status": "known",
+        "value": "arm64",
+        "source": {
+          "backend": "native",
+          "path": "Sysctl(\"hw.machine\")"
+        }
+      },
+      "family": {
+        "status": "missing",
+        "missing": {
+          "reason": "unsupported"
+        }
+      },
+      "model": {
+        "status": "missing",
+        "missing": {
+          "reason": "unsupported"
+        }
+      },
+      "stepping": {
+        "status": "missing",
+        "missing": {
+          "reason": "unsupported"
+        }
+      },
+      "codename": {
+        "status": "missing",
+        "missing": {
+          "reason": "unsupported"
+        }
+      },
+      "microcode": {
+        "status": "missing",
+        "missing": {
+          "reason": "unsupported"
+        }
+      },
+      "cores": {
+        "status": "known",
+        "value": 10,
+        "source": {
+          "backend": "sysctl",
+          "path": "hw.physicalcpu"
+        }
+      },
+      "threads": {
+        "status": "known",
+        "value": 10,
+        "source": {
+          "backend": "sysctl",
+          "path": "hw.logicalcpu"
+        }
+      },
+      "nominal_clock": {
+        "status": "missing",
+        "missing": {
+          "reason": "unsupported"
+        }
+      },
+      "features": {
+        "status": "missing",
+        "missing": {
+          "reason": "unsupported"
+        }
+      },
+      "caches": []
+    }
+  ],
+  "board": {
+    "id": "board",
+    "fields": {
+      "model": {
+        "status": "known",
+        "value": "MacBookPro18,2",
+        "source": {
+          "backend": "native",
+          "path": "Sysctl(\"hw.model\")"
+        }
+      }
+    }
+  },
+  "firmware": {
+    "id": "firmware",
+    "fields": {}
+  },
+  "memory": {
+    "total": {
+      "status": "known",
+      "value": 68719476736,
+      "source": {
+        "backend": "sysctl",
+        "path": "hw.memsize"
+      }
+    },
+    "kind": {
+      "status": "missing",
+      "missing": {
+        "reason": "unsupported"
+      }
+    },
+    "configured_speed": {
+      "status": "missing",
+      "missing": {
+        "reason": "unsupported"
+      }
+    },
+    "channels": {
+      "status": "missing",
+      "missing": {
+        "reason": "unsupported"
+      }
+    }
+  },
+  "modules": [],
+  "gpus": [],
+  "drives": [],
+  "batteries": [],
+  "displays": []
+}
