@@ -6,8 +6,8 @@ The complete identification pages, watch/log UI, SPD decoding and release packag
 planned in [plan.md](plan.md).
 
 Build from the repository root with Rust 1.100.1, pinned in `rust-toolchain.toml`. The GUI
-supports macOS and Linux. On macOS, install the Xcode command line tools. On Debian or
-Ubuntu, install the native GUI build dependencies before building `xxmon`:
+supports macOS and Linux. On macOS, building `xxmon` requires Xcode with its Metal
+toolchain. On Debian or Ubuntu, install the native GUI build dependencies:
 
 ```sh
 sudo apt-get install build-essential pkg-config libssl-dev libxkbcommon-dev \
